@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryan Pantelakis — Chick-fil-A Operator Candidate</title>
+<meta name="description" content="Ryan Pantelakis. Restaurant Launch Advisor and Chick-fil-A Operator candidate. Thirteen years in the business, launching new restaurants across the country.">
+
+<!-- When you host this, replace the URL below with your live link and add a hosted headshot URL for the preview image. -->
+<meta property="og:title" content="Ryan Pantelakis — Chick-fil-A Operator Candidate">
+<meta property="og:description" content="I open Chick-fil-A restaurants. Now I am ready to run one.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --moss: #2E3A2A;
+    --moss-deep: #232D20;
+    --bone: #F3EEE3;
+    --bone-2: #E9E2D2;
+    --honey: #D89A2D;
+    --rust: #A84A28;
+    --ink: #20271C;
+    --cream: #F3EEE3;
+    --sage: #BCC4AC;
+    --maxw: 1040px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bone);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 18px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 28px; }
+
+  .eyebrow {
+    font-family: "Bricolage Grotesque", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--honey);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    background: var(--moss);
+    color: var(--cream);
+    padding: 84px 0 78px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0; height: 6px; width: 100%;
+    background: linear-gradient(90deg, var(--honey) 0 55%, var(--rust) 55% 100%);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .hero h1 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 6.2vw, 4.3rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 18px 0 22px;
+    color: var(--cream);
+  }
+  .hero h1 .accent { color: var(--honey); }
+  .hero .lede {
+    font-size: 1.12rem;
+    color: var(--sage);
+    max-width: 30ch;
+  }
+  .hero .name-tag {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    margin-top: 26px;
+    font-size: 1.05rem;
+    color: var(--cream);
+  }
+
+  /* arched headshot frame, MCM layered */
+  .portrait {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    aspect-ratio: 3 / 4;
+  }
+  .portrait .block {
+    position: absolute;
+    inset: 18px -16px -16px 18px;
+    background: var(--honey);
+    border-radius: 150px 150px 14px 14px;
+  }
+  .portrait .frame {
+    position: absolute;
+    inset: 0;
+    border-radius: 150px 150px 14px 14px;
+    overflow: hidden;
+    background: var(--moss-deep);
+    border: 2px solid var(--bone-2);
+  }
+  .portrait img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .portrait .monogram {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    font-size: 4.5rem;
+    color: var(--sage);
+    letter-spacing: 0.04em;
+  }
+
+  /* ---------- VALUE ---------- */
+  .value { padding: 76px 0; background: var(--bone); }
+  .section-head {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.7rem, 3.6vw, 2.3rem);
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 38px;
+  }
+  .value-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px 48px;
+  }
+  .vitem { border-top: 2px solid var(--rust); padding-top: 16px; }
+  .vitem h3 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 600;
+    font-size: 1.18rem;
+    line-height: 1.25;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .vitem p { font-size: 1rem; color: #4a5142; }
+
+  /* ---------- WHY ---------- */
+  .why {
+    background: var(--moss-deep);
+    color: var(--cream);
+    padding: 78px 0;
+  }
+  .why .eyebrow { color: var(--honey); }
+  .why-body {
+    font-size: clamp(1.25rem, 2.6vw, 1.6rem);
+    line-height: 1.5;
+    max-width: 30ch;
+    margin: 22px 0 0;
+    color: var(--bone-2);
+  }
+  .why-body strong {
+    display: block;
+    margin-top: 26px;
+    font-weight: 600;
+    color: var(--cream);
+  }
+  .why-body strong em {
+    font-style: italic;
+    color: var(--honey);
+  }
+
+  /* ---------- CREDENTIALS ---------- */
+  .creds { padding: 70px 0; background: var(--bone-2); }
+  .creds ul { list-style: none; display: grid; gap: 0; }
+  .creds li {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(32,39,28,0.14);
+    font-size: 1.05rem;
+  }
+  .creds li:first-child { border-top: 1px solid rgba(32,39,28,0.14); }
+  .creds .dot {
+    flex: none;
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: var(--honey);
+    transform: translateY(2px);
+  }
+  .creds li b { font-family: "Source Serif 4", serif; font-weight: 600; }
+
+  /* ---------- CONTACT ---------- */
+  .contact {
+    background: var(--moss);
+    color: var(--cream);
+    padding: 76px 0 40px;
+    text-align: center;
+  }
+  .contact h2 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    margin: 16px auto 14px;
+    letter-spacing: -0.01em;
+  }
+  .contact p { color: var(--sage); max-width: 36ch; margin: 0 auto 28px; }
+  .btn {
+    display: inline-block;
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    background: var(--honey);
+    color: var(--moss-deep);
+    text-decoration: none;
+    padding: 15px 34px;
+    border-radius: 4px;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .btn:hover { background: #e8ad44; transform: translateY(-2px); }
+  .btn:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+  .footer-line {
+    margin-top: 54px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(243,238,227,0.18);
+    font-family: "Bricolage Grotesque", sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--sage);
+  }
+
+  a { color: var(--honey); }
+
+  /* ---------- reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 760px) {
+    body { font-size: 17px; }
+    .hero { padding: 56px 0 54px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 38px; text-align: center; }
+    .hero .lede, .why-body { margin-left: auto; margin-right: auto; }
+    .portrait { order: -1; max-width: 230px; }
+    .value-grid { grid-template-columns: 1fr; gap: 28px; }
+    .value, .why, .creds, .contact { padding: 54px 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal in">
+        <span class="eyebrow">Chick-fil-A Operator Candidate</span>
+        <h1>I open Chick-fil-A restaurants.<br><span class="accent">Now I am ready to run one.</span></h1>
+        <p class="lede">Thirteen years in the business, from behind the counter to launching new restaurants across the country. I know what a great opening looks like because I have built them.</p>
+        <p class="name-tag">Ryan Pantelakis</p>
+      </div>
+      <div class="portrait reveal in">
+        <span class="block"></span>
+        <div class="frame">
+          <!-- Drop a file named headshot.jpg next to this page and it appears automatically. -->
+          <img src="headshot.jpg" alt="Ryan Pantelakis" onerror="this.style.display='none'">
+          <span class="monogram" aria-hidden="true">RP</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- VALUE -->
+  <section class="value">
+    <div class="wrap">
+      <h2 class="section-head reveal">The value I add</h2>
+      <div class="value-grid">
+        <div class="vitem reveal">
+          <h3>I launch restaurants, not just support them</h3>
+          <p>As a Restaurant Launch Advisor and Grand Opening Supervisor, I lead new openings across multiple markets and set teams up to win from day one.</p>
+        </div>
+        <div class="vitem reveal">
+          <h3>Operational discipline that scales</h3>
+          <p>Lean Six Sigma Black Belt. I find the waste, fix the process, and protect the guest experience while I do it.</p>
+        </div>
+        <div class="vitem reveal">
+          <h3>Built by an Operator</h3>
+          <p>I came up as a Multi-Unit Operating Partner under a Chick-fil-A Operator. I have run the business, not just studied it.</p>
+        </div>
+        <div class="vitem reveal">
+          <h3>Thirteen years of perspective</h3>
+          <p>From team member to corporate launch work, I have seen this business from every seat in the restaurant.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="why">
+    <div class="wrap reveal">
+      <span class="eyebrow">The why</span>
+      <p class="why-body">My path started with an Operator named Bob Kyle. He handed me a reading list, told me the Parable of the Bricklayers, and then did something I will never forget. He paid for me to go back and finish my degree.
+      <strong>That is the kind of Operator I intend to be. <em>The business runs on numbers. It lasts on people.</em></strong></p>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section class="creds">
+    <div class="wrap">
+      <h2 class="section-head reveal">Credentials</h2>
+      <ul class="reveal">
+        <li><span class="dot"></span><span><b>B.A., Business Management</b> — University of Florida, 3.7 GPA</span></li>
+        <li><span class="dot"></span><span><b>A.A.</b> — Seminole State College</span></li>
+        <li><span class="dot"></span><span><b>Lean Six Sigma Black Belt</b></span></li>
+        <li><span class="dot"></span><span><b>Leadership Development Program</b> — Chick-fil-A, Inc.</span></li>
+        <li><span class="dot"></span><span><b>13 years</b> of Chick-fil-A experience</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="contact">
+    <div class="wrap reveal">
+      <span class="eyebrow">Let's talk</span>
+      <h2>I would welcome the conversation.</h2>
+      <p>If you are considering me for an Operator opportunity, reach out anytime. Open to relocation.</p>
+      <!-- Replace the email below with your real address. -->
+      <a class="btn" href="mailto:ryan@example.com">Email me</a>
+      <div class="footer-line">Ryan Pantelakis &nbsp;·&nbsp; Chick-fil-A Operator Candidate</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var els = document.querySelectorAll('.reveal:not(.in)');
+      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12 });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+</html>
